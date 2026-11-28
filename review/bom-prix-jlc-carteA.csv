@@ -1,0 +1,39 @@
+Designator,Comment,LCSC,Manufacturer,MPN,Package,Description,LibType,QtyOrdered_30boards,Total_USD_30boards,USD_per_board
+"C101,C109",4.7uF100VX7R,C381466,PSA(Prosperity Dielectrics),FS32X475K101EGG,1210,100V 4.7uF X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,Extended,62.0,8.8226,0.2941
+C102,100nF100VX7R,C15725,Samsung Electro-Mechanics,CL10B104KC8NNNC,0603,100V 100nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,Extended,46.0,0.3818,0.0127
+C103,2.2nF50VX7R,C1604,FH (Guangdong Fenghua Advanced Tech),0603B222K500NT,0603,2.2nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,Basic,40.0,0.4360,0.0145
+"C104,C105,C110",22uF25VX7R,C309062,Samsung Electro-Mechanics,CL32B226KAJNNNE,1210,22uF 25V X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,Extended,92.0,10.6720,0.3557
+"C106,C302,C501,C502,C506",100nF25VX7R,C14663,YAGEO,CC0603KRX7R9BB104,0603,100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,Basic,165.0,0.7920,0.0264
+C107,3.3nF50VX7R,C1613,Samsung Electro-Mechanics,CL10B332KB8NNNC,0603,3.3nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,Basic,40.0,0.3520,0.0117
+C108,56pF50VC0G,C39148,Samsung Electro-Mechanics,CL10C560JB8NNNC,0603,50V 56pF C0G ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,Extended,40.0,1.1680,0.0389
+"C301,C304,C305,C504,C505,C507",10uF25VX7R,C15850,Samsung Electro-Mechanics,CL21A106KAYNNNE,0805,10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,Basic,190.0,5.8140,0.1938
+C401,47uF100Valu,C87862,Honor Elec,RVT2A470M1010,"SMD,D10xL10.2mm","-55℃~+105℃ 10.2mm 100V 10mm 2000hrs@105℃ 47uF ±20% SMD,D10xL10.2mm Aluminum Electrolytic Capacitors - SMD ROHS",Extended,31.0,4.6655,0.1555
+C402,470nF25V,C1623,Samsung Electro-Mechanics,CL10B474KA8NNNC,0603,25V 470nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,Basic,40.0,0.3680,0.0123
+C503,1uF,C15849,Samsung Electro-Mechanics,CL10A105KB8NNNC,0603,1uF 50V X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,Basic,40.0,0.5440,0.0181
+D101,PDS5100,C124201,Diodes Incorporated,PDS5100-13,Power-DI-5,-65℃~+150℃ 1 Independent 100V 120A 15uA@100V 5A 790mV@5A Power-DI-5 Schottky Diodes ROHS,Extended,30.0,9.9540,0.3318
+D401,SMBJ48A,C133659,STMicroelectronics,SMBJ48A-TR,SMB(DO-214AA),-55℃~+150℃ 100V 200nA 40A@8/20us 48V 4kW@8/20us 56.1V IEC 61000-4-2、IEC 61000-4-5 TVS Unidirectional SMB(DO-214AA) ESD and Surge Protection (TVS/ESD) ROHS,Extended,32.0,7.5872,0.2529
+D402,BZT52C12,C19077410,hongjiacheng,BZT52C12,SOD-123,-55℃~+150℃ 1 Independent 100nA@8V 11.4V~12.6V 12V 150Ω 25Ω 350mW SOD-123 Zener Diodes ROHS,Extended,40.0,0.6760,0.0225
+"D501,D502",B5819W,C8598,"Jiangsu Changjing Electronics Technology Co., Ltd.",B5819W SL,SOD-123,1A 40V 600mV@1A 9A Independent SOD-123 Schottky Diodes ROHS,Basic,68.0,1.6116,0.0537
+F401,2A63V,C136345,Shenzhen JDT Fuse,JFC1206-1200FS,1206,-55℃~+125℃ 0.41 1.6mm 2A 3.2mm 50A 63V 63V Surface Mount Fuse 1206 Disposable fuses ROHS,Extended,34.0,2.0706,0.0690
+J501,USB-C,C165948,Korean Hroparts Elec,TYPE-C-31-M-12,SMD,"-30℃~+80℃ 1 10,000 cycles 16P 20V 5A 7.35mm Female Surface Mount, Right Angle Type-C SMD USB Connectors ROHS",Extended,30.0,5.6220,0.1874
+L301,10uH,C2046332,BOURNS,SRN6045TA-100M,"SMD,6x6mm","10uH 3.2A 4.6A 52mΩ ±20% SMD,6x6mm Power Inductors ROHS",Extended,30.0,7.1700,0.2390
+Q401,NCE01P18K,C115990,Wuxi NCE Power Semiconductor,NCE01P18K,TO-252-2L,-55℃~+175℃ 1 P-Channel 100V 120mΩ@10V 125pF 129pF 18A 3.81nF 3V 70W 70nC@10V P-Channel TO-252-2L MOSFETs ROHS,Extended,30.0,13.7790,0.4593
+R101,232k1%,C227719,YAGEO,AC0603FR-07232KL,0603,-55℃~+155℃ 100mW 232kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS,Extended,40.0,0.2320,0.0077
+"R102,R503,R504,R507,R508,R509",10k1%,C25804,UNI-ROYAL(Uniroyal Elec),0603WAF1002T5E,0603,-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS,Basic,190.0,0.3230,0.0108
+"R103,R401",100k1%,C25803,UNI-ROYAL(Uniroyal Elec),0603WAF1003T5E,0603,-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS,Basic,70.0,0.1820,0.0061
+"R104,R106",453k1%,C25818,UNI-ROYAL(Uniroyal Elec),0603WAF4533T5E,0603,-55℃~+155℃ 100mW 453kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS,Extended,70.0,0.1120,0.0037
+R105,49.9k1%,C23184,UNI-ROYAL(Uniroyal Elec),0603WAF4992T5E,0603,-55℃~+155℃ 100mW 49.9kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS,Basic,40.0,0.1160,0.0039
+R301,105k1%,C16840,UNI-ROYAL(Uniroyal Elec),0603WAF1053T5E,0603,-55℃~+155℃ 100mW 105kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS,Extended,40.0,0.0680,0.0023
+R302,20k1%,C4184,UNI-ROYAL(Uniroyal Elec),0603WAF2002T5E,0603,-55℃~+155℃ 100mW 20kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS,Basic,40.0,0.0720,0.0024
+R402,220k,C22961,UNI-ROYAL(Uniroyal Elec),0603WAF2203T5E,0603,-55℃~+155℃ 100mW 220kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS,Basic,40.0,0.0600,0.0020
+"R501,R502",33,C23140,UNI-ROYAL(Uniroyal Elec),0603WAF330JT5E,0603,-55℃~+155℃ 100mW 33Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS,Basic,70.0,0.1330,0.0044
+"R505,R506",5.1k,C23186,UNI-ROYAL(Uniroyal Elec),0603WAF5101T5E,0603,-55℃~+155℃ 100mW 5.1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS,Basic,70.0,0.1050,0.0035
+"SW501,SW502",PTS810BOOT/RESET,C221895,C&K,PTS810SJG250SMTRLFS,"SMD-4P,4.2x3.2mm","-40℃~+85℃ 16V 2.5mm 3.2mm 4.2mm 4N 50mA J-Lead Round Button SPST Surface Mount,Vertical SMD-4P,4.2x3.2mm Tactile Switches ROHS",Extended,60.0,17.5920,0.5864
+U1,LM5013DDAR,C5383001,Texas Instruments,LM5013DDAR,PowerSOIC-8,-40℃~+150℃@(TJ) 1 10uA 1MHz 3.5A 6V~100V Buck Buck Built-in No PowerSOIC-8 DC-DC Converters ROHS,Extended,30.0,28.7400,0.9580
+U3,TPS560200,C83671,Texas Instruments,TPS560200DBVR,SOT-23-5,-40℃~+125℃@(TJ) 1 4.5V~17V 500mA 600kHz 60uA 800mV~6.5V Adjustable Buck Buck Built-in Yes SOT-23-5 DC-DC Converters ROHS,Extended,30.0,11.5650,0.3855
+U501,ESP32-C3-WROOM-02U,C2926676,Espressif Systems,ESP32-C3-WROOM-02U-N4,SMD-19P,-40℃~+85℃ -98dBm 2.4GHz 20.5dBm 345mA 3V~3.6V 82mA Bluetooth5.0 ESP32-C3 Chip UART、SPI、I2C、I2S、JTAG、USB SMD-19P WiFi Modules ROHS,Extended,30.0,79.8690,2.6623
+"U502,U503",74AHCT1G125,C12494,Nexperia,"74AHCT1G125GV,125",TSOP-5,"-40℃~+125℃ 1 1 4.5V~5.5V 4.8ns@4.5V,50pF 40uA 74AHCT 8mA 8mA Output enable、Level shifting Tri-State Unidirectional TSOP-5 Buffers, Drivers, Receivers, Transceivers ROHS",Extended,62.0,10.5958,0.3532
+U504,AP2112K-3.3,C22365427,MSKSEMI,AP2112K-3.3TRG1(MS),SOT-23-5,"-40℃~+125℃@(Tj) 1 2uA 3.3V 320mV@(600mA) 600mA 6V 75dB@(1kHz) Fixed Over Current Protection、Over Temperature Protection、Enable Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",Extended,34.0,2.7132,0.0904
+U505,USBLC6-2SC6,C2687116,"UMW(Youtai Semiconductor Co., Ltd.)",USBLC6-2SC6,SOT-23-6,0.35pF、0.8pF 100nA 150W@8/20us 15V 2 5V 6A@8/20us 6V ESD SOT-23-6 ESD and Surge Protection (TVS/ESD) ROHS,Extended,34.0,1.6286,0.0543
+L101,33uH,(non assemblé JLC),Bourns,SRP1038CC-330M,10x10x3.8,Power inductor 33uH Isat 6A,hand-solder,,,
+J401,XT30PW-F,(non assemblé JLC),AMASS,XT30PW-F,THT,XT30 female PCB horizontal,hand-solder,,,

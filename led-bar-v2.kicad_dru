@@ -1,0 +1,18 @@
+(version 1)
+
+# Pastilles CMS reliées en plein aux plans de masse (meilleure thermique,
+# assemblage machine). Les pastilles traversantes gardent des branches
+# thermiques pour la soudure à la main (XT30, fils).
+(rule "SMD pads solid to zones"
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'SMD'")
+	(constraint zone_connection solid))
+
+# Vias thermiques sous le LM5013 et l'ESP32 : pleins (évacuation de chaleur).
+(rule "Thermal vias solid"
+	(condition "A.Type == 'Pad' && (A.intersectsCourtyard('U1') || A.intersectsCourtyard('U501') || A.intersectsCourtyard('J501'))")
+	(constraint zone_connection solid))
+
+# Vias de la carte et vias thermiques des empreintes : pleins.
+(rule "Vias solid to zones"
+	(condition "A.Type == 'Via'")
+	(constraint zone_connection solid))
