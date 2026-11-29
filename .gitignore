@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# KiCad : verrous, sauvegardes, caches, état local de l'interface
+~*.lck
+*.lck
+*-backups/
+_autosave-*
+\#auto_saved_files\#
+fp-info-cache
+*.kicad_prl
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# KiCad 10 : historique local (dépôt git interne)
+.history/
+.history
+
+# Claude Code : réglages locaux
+.claude/settings.local.json

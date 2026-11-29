@@ -149,3 +149,16 @@ Vérifié sur datasheets (`datasheets/SRP1038CC.pdf`, `srn6045ta.pdf`, `DOC01315
 - Composants hauts (C401 10,2 mm, XT30) hors de l'ombre de la carte contrôle ; pas d'ESP au-dessus de U1/D101/L101.
 - Boîtier : plastique autre que PLA (PETG/ASA), **trous d'aération sur les côtés**, antenne 2,4 GHz souple (sans plan de masse) dans l'embout imprimé, loin de l'alu et du ruban.
 - Dénomination : « carte puissance » / « carte contrôle » (éviter PCB_A/PCB_B, confusion avec cartes A/B).
+- **Mise à jour 2026-11-28** : carte puissance **vissée sur le profilé** (rebords du U arrière rabotés ou simplement percés), contact thermique par pad (épaisseur selon le montage). **Carte contrôle au-dessus sur entretoises** (+ barrettes 2,54 pour la liaison électrique). Profilé JC-2518-2, cotes estimées sur l'image vendeur (à confirmer au pied à coulisse) : parois ~0,8 mm, cloison ~1,1 mm, U arrière ~18,4 mm de large intérieur × ~4,5–5 mm de haut, rebords ~3 mm vers l'intérieur (ouverture ~12–13 mm).
+- Outils 3D : build123d (Python 3.12, venv `~/.venvs/cad`) → STEP/STL ; FreeCAD pour visualiser.
+- **Décisions v2 (2026-11-28, suite)** :
+  - Vis et entretoises **M2**.
+  - Carte puissance, de gauche (embout) à droite (intérieur) : pastilles **ruban avant** côté embout → entrée 48 V / buck 12 V → **XT30 vertical** (AMASS **XT30UPB-F**, C108769, fiche vers le haut du boîtier) + pastilles **bus 48 V** côte à côte (trajet 7,5 A court) → pastilles **ruban arrière** tout à droite.
+  - **Largeur carte puissance inchangée : 16 mm.**
+  - Boutons BOOT/RESET **conservés** pour l'instant. USB-C pas forcément accessible de l'extérieur (flash sur l'établi puis mises à jour Wi-Fi) → côté indifférent.
+  - Cuivre 2 oz = +50 $ sur 30 cartes.
+  - On fait la v2 avant de commander quoi que ce soit.
+  - **Panneau maison** : 2 cartes puissance + 1 carte contrôle par panneau (= 1 barre), languettes (mouse bites, autorisées en Economic), 15 panneaux. Deux projets KiCad (puissance, contrôle) + panneau généré (KiKit) avec repères renommés par carte pour la BOM/CPL JLC.
+  - **Fixation (correction)** : la carte puissance est vissée (M2) sur une **pièce en T** (plastique ou alu) glissée dans le U arrière du profilé (semelle sous les rebords, âme qui sort par l'ouverture ~12–13 mm). → trous M2 **sur l'axe central** de la carte (pas sur les bords), non métallisés, zone libre ~Ø5,5 mm, placés de part et d'autre de la zone chaude (U1/D101/L101) pour bien comprimer le pad. Dessous de carte plat sur la largeur de l'âme du T (pas de picots traversants dans cette bande). Un T en alu en contact avec la cloison (hors ruban arrière) sert aussi de pont thermique.
+  - Plusieurs pièces en T (une par groupe de vis) ; **entre les T, pad thermique** (épaisseur = hauteur du T + ~10–20 % de compression) sous la zone chaude → les trous M2 encadrent la zone chaude, aucun trou dans celle-ci.
+  - **Pas d'entretoises** : la carte contrôle tient uniquement par ses connecteurs vers la carte puissance (barrettes 2,54 mâle/femelle, une à chaque bout), maintenue par le couvercle du boîtier. USB-C non accessible de l'extérieur.
