@@ -1,0 +1,66 @@
+(version 1)
+
+(rule "Board_0-SMD pads solid to zones"
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'SMD'")
+	(constraint zone_connection solid))
+
+# Vias thermiques sous le LM5013 : pleins (évacuation de chaleur).
+(rule "Board_0-Thermal vias solid"
+	(condition "A.Type == 'Pad' && (A.intersectsCourtyard('U1') || A.intersectsCourtyard('U501') || A.intersectsCourtyard('J501'))")
+	(constraint zone_connection solid))
+
+# Vias de la carte et vias thermiques des empreintes : pleins.
+(rule "Board_0-Vias solid to zones"
+	(condition "A.Type == 'Via'")
+	(constraint zone_connection solid))
+
+# MINI-1 : antenne en débord, le bord de carte passe juste sous la limite module/antenne
+# (guide Espressif). La rangée de pastilles GND côté antenne est donc à 0,3 mm du bord.
+(rule "Board_0-MINI-1 bord de carte"
+	(condition "A.memberOfFootprint('U501')")
+	(constraint edge_clearance (min 0.25mm)))
+
+# Trous M2,5 (H1-H3) : entretoise hexagonale 5 mm sur plats / tête de vis -> pas de cuivre
+# à moins de 2 mm du bord du trou (zone libre ~Ø6,7).
+(rule "Board_0-Trous M2.5 zone libre"
+	(condition "A.Type == 'Pad' && (A.intersectsCourtyard('H1') || A.intersectsCourtyard('H2') || A.intersectsCourtyard('H3'))")
+	(constraint clearance (min 2.0mm))
+	(constraint hole_clearance (min 2.0mm)))
+
+# LM5013 (SOIC-8 + pad exposé) : l'empreinte elle-même met ~0,2 mm entre les broches et l'EP.
+# Les classes Alim_12V / Alim_48V (0,25 / 0,4 mm) ne s'appliquent pas entre pastilles de U1.
+(rule "Board_0-U1 pastilles internes"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U1') && B.memberOfFootprint('U1')")
+	(constraint clearance (min 0.15mm)))
+(rule "Board_1-SMD pads solid to zones"
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'SMD'")
+	(constraint zone_connection solid))
+
+# Vias thermiques sous le LM5013 : pleins (évacuation de chaleur).
+(rule "Board_1-Thermal vias solid"
+	(condition "A.Type == 'Pad' && (A.intersectsCourtyard('U1') || A.intersectsCourtyard('U501') || A.intersectsCourtyard('J501'))")
+	(constraint zone_connection solid))
+
+# Vias de la carte et vias thermiques des empreintes : pleins.
+(rule "Board_1-Vias solid to zones"
+	(condition "A.Type == 'Via'")
+	(constraint zone_connection solid))
+
+# MINI-1 : antenne en débord, le bord de carte passe juste sous la limite module/antenne
+# (guide Espressif). La rangée de pastilles GND côté antenne est donc à 0,3 mm du bord.
+(rule "Board_1-MINI-1 bord de carte"
+	(condition "A.memberOfFootprint('U501')")
+	(constraint edge_clearance (min 0.25mm)))
+
+# Trous M2,5 (H1-H3) : entretoise hexagonale 5 mm sur plats / tête de vis -> pas de cuivre
+# à moins de 2 mm du bord du trou (zone libre ~Ø6,7).
+(rule "Board_1-Trous M2.5 zone libre"
+	(condition "A.Type == 'Pad' && (A.intersectsCourtyard('H1') || A.intersectsCourtyard('H2') || A.intersectsCourtyard('H3'))")
+	(constraint clearance (min 2.0mm))
+	(constraint hole_clearance (min 2.0mm)))
+
+# LM5013 (SOIC-8 + pad exposé) : l'empreinte elle-même met ~0,2 mm entre les broches et l'EP.
+# Les classes Alim_12V / Alim_48V (0,25 / 0,4 mm) ne s'appliquent pas entre pastilles de U1.
+(rule "Board_1-U1 pastilles internes"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U1') && B.memberOfFootprint('U1')")
+	(constraint clearance (min 0.15mm)))

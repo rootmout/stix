@@ -162,3 +162,80 @@ Vérifié sur datasheets (`datasheets/SRP1038CC.pdf`, `srn6045ta.pdf`, `DOC01315
   - **Fixation (correction)** : la carte puissance est vissée (M2) sur une **pièce en T** (plastique ou alu) glissée dans le U arrière du profilé (semelle sous les rebords, âme qui sort par l'ouverture ~12–13 mm). → trous M2 **sur l'axe central** de la carte (pas sur les bords), non métallisés, zone libre ~Ø5,5 mm, placés de part et d'autre de la zone chaude (U1/D101/L101) pour bien comprimer le pad. Dessous de carte plat sur la largeur de l'âme du T (pas de picots traversants dans cette bande). Un T en alu en contact avec la cloison (hors ruban arrière) sert aussi de pont thermique.
   - Plusieurs pièces en T (une par groupe de vis) ; **entre les T, pad thermique** (épaisseur = hauteur du T + ~10–20 % de compression) sous la zone chaude → les trous M2 encadrent la zone chaude, aucun trou dans celle-ci.
   - **Pas d'entretoises** : la carte contrôle tient uniquement par ses connecteurs vers la carte puissance (barrettes 2,54 mâle/femelle, une à chaque bout), maintenue par le couvercle du boîtier. USB-C non accessible de l'extérieur.
+
+## Ruban retenu (2026-11-30)
+- **BTF-Lighting WS2814 12 V RGBW, 84 LED/m** (3 LED par IC → 28 px/m, 8 bits/canal, blanc froid ~6300 K, IRC 93). Remplace l'UCS8904 envisagé (le 16 bits n'apporte presque rien en Art-Net 8 bits ; le blanc 6300 K est accepté). ~4 $/m.
+- Mesure photométrique vendeur (EVERFINE, 13/10/2025, sous 12,0 V, **longueur d'échantillon non indiquée, probablement 1 m**) : R/V/B/W ≈ 0,49 A (5,9 W) chacun, RVB = 1,33 A (16 W, 497 lm), blanc seul 405 lm (69 lm/W). Tous canaux estimés ~21–22 W/m.
+- Par carte puissance (2 × 0,75 m) : ~33 W → ~2,9 A en 12 V + carte contrôle → crête self ~3,3 A < IPEAK min LM5013 (3,7 A, datasheet §7.5). **Pas de plafond de luminosité nécessaire** si la mesure est bien par mètre. Un ruban annoncé 29–30 W/m imposerait un plafond WLED ~80 % (luminosité max, pas l'ABL qui raisonne sur le ruban entier alors qu'une carte n'en alimente que la moitié).
+- WLED : type SK6812/WS2814 RGBW, ordre des couleurs à vérifier sur un bout de ruban.
+- À faire : élargir les pistes +12V vers J601/J602 (~1,4 A par pastille) ; vérifier si le WS2814 a une ligne data de secours.
+
+## Longueurs alu / ruban / diffuseur (à valider plus tard — 2026-12-02)
+- Hypothèses : ruban WS2814 coupé tous les 35,714 mm (1000/28) ; bouchons (extensions ABS) de 20 mm à chaque bout avec plaque de bout de 1,6 mm ; ~1 mm de marge par bout entre ruban et plaque.
+- Formule : **alu = n × 35,714 − 34,8 mm** ; barre totale = alu + 40 ; diffuseur (entre plaques) = alu + 36,8.
+- **Retenu provisoirement : 41 segments avant (1 464,3 mm) → alu ≈ 1 429,5 mm** (≈ 70 mm à retirer des profilés de 1,5 m), barre ≈ 1 469,5 mm, diffuseur ≈ 1 466,3 mm. 42 segments impossibles (diffuseur de 1,5 m trop court).
+- Ruban arrière : exclu sur les 99 mm de support en H à chaque bout → ~1 232 mm dispo → 34 segments (1 214 mm).
+- Coupure +12 V au milieu : avant 20 | 21 segments, arrière 17 | 17.
+- **Procédure** : couper d'abord un ruban de 41 segments et le **mesurer** (les bobines sont des tronçons de 0,5 m soudés, le pas réel varie de quelques mm), puis couper l'alu à L_ruban − 34,8 mm (ou ≈ L_ruban − 31,8 mm pour 2–3 mm de marge par bout), puis le diffuseur à alu + 36,8 mm.
+- Le modèle Fusion utilise encore L_barre = 1500 mm (alu 1460 mm) : à mettre à jour une fois la longueur validée.
+
+## Refonte V3.1 — exigences (2026-12-02, à réaliser)
+Contexte : modèle Fusion V3.1 (extension ABS de 20 mm à chaque bout, carte contrôle qui dépasse dans l'extension côté A, côté B = carte puissance seule, alu ≈ 1430 mm cf. section longueurs).
+- **Carte contrôle** :
+  - Remplacer ESP32-C3-WROOM-02U par **ESP32-C3-MINI-1** (antenne PCB, ~13,2 × 16,6 × 2,4 mm) monté **en bout de carte côté embout**, antenne **en débord** du bord de carte (pas de cuivre dessous), plan de masse + vias denses derrière le module (guide Espressif). Plan B même empreinte : MINI-1U (u.FL).
+  - Carte **prolongée côté embout** pour que l'antenne soit dans l'extension ABS : ≥ 15 mm de tout métal (alu, carte puissance, inserts/vis) et **≥ 15 mm du ruban avant**.
+  - **Baisser la carte** au maximum : face composants vers Y ≈ 9,5 mm au-dessus du dessous de la carte puissance (antenne à ~15 mm du ruban avant) → écart inter-cartes ~7,5–8 mm avec **barrettes femelles basses (~5 mm)**.
+  - Décaler **L301** (SRN6045, ~4,5 mm) hors de l'aplomb de **L101** (3,8 mm) ; vérifier toutes les superpositions de hauteur.
+  - Envisager 4 couches pour raccourcir la carte (vérifier support PCBA Economic 4 couches).
+- **Carte puissance** :
+  - **C401 (47 µF 100 V, 10 mm de haut) hors de l'ombre de la carte contrôle**, côté XT30 (zone sans couvercle) ; garder 100 V électrolytique (ESR = amortissement branchement à chaud).
+  - Regrouper l'**étage d'entrée côté XT30** : XT30/J402 → F401 → Q401 (+ R401/C402/D402/R402) → C401 → buck ; supprime la longue piste BUS 0,5 mm le long du bord.
+  - Carte allongée de ~10–15 mm (≈ 105–110 mm) si nécessaire.
+  - **Vis M2 recentrées vers l'axe de la carte** (plus loin des bords longs ; tient mieux dans la languette du support, supprime le débord de l'avant-trou de H2), en restant hors de la zone pad thermique et du buck ; carte un peu plus longue acceptée.
+  - **Éloigner le XT30 des barrettes Dupont** (aujourd'hui ~5,5 mm entre broches J701 et corps XT30) : viser ≥ 10–15 mm pour enficher la fiche sans gêner la carte contrôle.
+  - Carte puissance qui s'arrête au début de l'alu côté embout (pas de cuivre sous l'antenne).
+- **Ensuite** : STEP des deux cartes → Fusion (support en H, couvercle, plot de vis, rainures, aérations recalés à la nouvelle hauteur/longueur).
+- **À vérifier avant** : MINI-1 chez JLC (stock, LGA en Economic), barrettes femelles basses 2,54 mm (hauteur, LCSC).
+
+## Fixation de la barre (2026-12-03)
+- 2 inserts filetés sur chaque boîtier arrière, juste derrière la carte de contrôle (taille à définir, M3 envisagé).
+- Suspension plafond : une vis à œil dans un insert de chaque boîtier ; barres chaînées par câble XT30 mâle-mâle entre boîtiers voisins.
+- Alignement bout à bout : languette plastique vissée sur les 2 inserts de chaque boîtier de deux barres voisines (suspension possible depuis la languette).
+- Pied au sol : languette verticale du pied vissée sur les 2 inserts du boîtier du bas ; embout avec la carte de contrôle (antenne) en haut.
+- Contraintes : inserts/vis métalliques à ≥ 15 mm de l'antenne MINI-1 ; boîtiers vers le haut, diffuseur vers le bas/public.
+- Fiche technique : v2/plans/fiche-technique-barre-led-V3.2.pdf (générée par v2/plans/fiche_technique.py).
+
+## V4 — carte unique (2026-12-07)
+- Projet : `v4/carte-unique/led-bar-v4.kicad_pro` (fusion puissance V3.2 + contrôle V3.2, sans barrettes de liaison). 2 couches, composants sur une face, carte 154,6 × 15,6 mm plaquée sous la cloison (16,0 mm entre les jambes alu estimé ; **largeur intérieure de la gouttière arrière confirmée par le fabricant : 18,28 mm** le 2026-12-08, soit ~1,3 mm de jeu par côté ; pattes arrière retirées), MINI-1 à antenne PCB en débord au bout côté embout (alu à ≥ 15 mm de l'antenne).
+- Ordre (embout → intérieur) : MINI-1, ESP/USB-C (encoche ~11 mm dans la jambe alu au droit de la bouche), convertisseurs de niveau, trou H1 (M2,5, 39 mm ≈ 25 %), LDO, buck 5 V, buck 12 V (zone pad thermique), trou H2 (98,3 mm), étage d'entrée, C401, XT30 **mâle** (XT30UPB-M, C428721), J402 bus, J602 ruban AR, J601 ruban AV, trou H3 en bout.
+- Routage : Freerouting 2.6.0 (Java Temurin) sur DSN exporté par pcbnew, + zones de cuivre pour le nœud de commutation 12 V, la sortie 12 V, le 12 V vers les rubans (bande en face inférieure le long du bord) et le bus 48 V ; retouches manuelles (largeurs puissance, IO2, C402, vias de couture). DRC : 0 erreur, 0 connexion manquante (restent des avertissements de sérigraphie et la synchro des champs LCSC empreinte ↔ schéma).
+- Règles : classes Alim_48V (0,5 mm / isolement 0,2 mm), Alim_12V (0,6 / 0,2), Alim_basse (0,3 / 0,2), USB (0,2), piste mini 0,15 mm ; règles .kicad_dru : zone libre 2 mm autour des trous M2,5, bord de carte 0,25 mm pour le MINI-1, isolement interne de l'empreinte U1.
+- Points faibles connus : DATA_ARRIERE ne mord plus sur la bande +12 V inférieure que sur ~8 mm au total (sous la via +48 V x≈195 et sous l'étage d'entrée x 207,6–213,5, où la bande garde 1,3 mm ; 1,84 mm ailleurs) ; via dans la pastille de C402 évitée par rotation/décalage de C402. (Arrivée +48 V de U1 élargie à 0,6 mm après suppression manuelle d'une via GND en (188,93 ; 111,78).)
+- Sérigraphie (2026-12-07) : textes en anglais, références 0,8 mm sans chevauchement. Libellés en bout de carte : `48V` (XT30), `BUS` +/− (J402), `REAR` / `FRONT` (rubans) et `GND` / `DATA` / `12V` par rangée. Références masquées pour H1–H3, les pastilles à fils, et 21 composants trop serrés ou cachés sous leur boîtier (L101, L301, C401, U1, J501, SW501, U505, colonne de passifs de l'ESP, milieu des rangées du buck 12 V) ; elles restent sur la couche Fab. Boutons : `BOOT` sous SW501 et `RST` au-dessus de SW502 (leurs références et celle de C507 sont masquées). Version au dos : `LED BAR V4  2026-12` (B.SilkS, x ≈ 225, dans le même sens que THERMAL PAD). Marquage `THERMAL PAD` unique (B.SilkS), cadre décalé à x = 179,6 pour dégager H2. Script : `$CLAUDE_JOB_DIR/tmp/scripts/silk_fix.py` ; sauvegarde avant changement : `v4/carte-unique/freerouting/led-bar-v4-avant-serigraphie.kicad_pcb`.
+
+### V4 — chanfrein et panneau (2026-12-07)
+- Chanfrein 1 mm à 45° sur les deux coins côté XT30 (x = 254,6). Sauvegarde : `v4/carte-unique/freerouting/led-bar-v4-avant-chanfrein.kicad_pcb`.
+- Panneau `v4/panel/led-bar-v4-panel.kicad_pcb` : **2 cartes = 1 barre** (B1 complète, B2 puissance seule), ≈ 154,7 × 41,3 mm (ramené de 4 à 2 cartes : minimum JLC de 5 panneaux, donc 5 barres pour un premier essai), séparation V-cut (3 lignes sur Cmts.User, 0,3 mm de dégagement), rails haut/bas de 5 mm, 4 trous d'outillage Ø1,152 mm, 3 repères par face. Les attaches classiques ont été écartées : le seul endroit libre sur les deux bords longs est x 193–237, ce qui laisserait la partie ESP sans maintien.
+- L'antenne du MINI-1 dépasse de 5,4 mm à gauche de chaque carte, hors du contour du panneau, et aucun rail n'est prévu de ce côté. À faire confirmer par JLC.
+- Montage mixte : 1 carte complète et 1 carte « puissance seule », sans les 3xx (buck 5 V) ni les 5xx (ESP, USB, BOOT/RST, LDO, adaptateurs de niveau). Ça se gère dans le BOM et le fichier de placement, pas dans le PCB.
+- Regénération : `v4/panel/make_panel.sh` (KiKit 1.8.1 avec le Python de KiCad, puis remplissage des zones avec les règles du projet, KiKit ne les respectant pas).
+- Fichiers JLC du panneau : `v4/fab/jlcpcb-panel-2026-12-08/` (Gerber zip, BOM 37 lignes / 88 pièces, CPL 88 lignes, LISEZMOI). B1 complète (61 pièces), B2 puissance seule (27 pièces). Soudé à la main : J401 (XT30). L101 ajoutée au BOM : SRP1038C-330M (C7320527) en rupture chez JLC (5 en stock pour 8–10 nécessaires), remplacée par la **SRP1038A-330M (C2041318, 22 en stock)**. Même boîtier 11 × 10 × 3,8 mm et même plan de pastilles (13,6 / 5,4 / 3,5 mm), donc même empreinte. 3,5 A nominal, saturation 5 A (−20 % L), 92/112 mΩ, AEC-Q200. Saturation 5 A au lieu de 6 A : toujours au-dessus du pic de ~3,3 A et de la limite de 3,8 A fixée plus haut. Champs LCSC/MPN mis à jour dans le schéma. Fichier de placement dérivé de l'export Konnect de la carte seule (correction J501 180° → 0°), translaté par carte ; les coordonnées des U1 recoupent le panneau. À vérifier dans l'aperçu JLC.
+- **L101 définitive (2026-12-08) : FANGCHENG FCH1050-330M (C20415549, ~1000 en stock, 0,29 $)**, choisie pour sa marge : 33 µH, 5 A nominal, saturation 6 A (−30 % L), 72/90 mΩ, moulée 11,5 × 10,5 × 5,0 mm max. Nouvelle empreinte `led-bar-v2:L_FANGCHENG_FCH1050` (pastilles 2,5 × 4,0 mm, centres à 7,0 mm, 9,5 mm hors tout, d'après la datasheet `datasheets/L101_FCH1050-330M_FANGCHENG_C20415549.pdf`), zone de dégagement à 0,15 mm pour éviter D101. Modèle 3D `led-bar-v2.3dshapes/L_FANGCHENG_FCH1050.step` généré avec build123d d'après les cotes. Remplacement fait dans KiCad (« Mettre à jour le PCB depuis le schéma »), car Konnect refusait (`routed_pad_moved`) alors que seules des zones touchaient les pastilles. DRC : 0 erreur, 0 connexion manquante. Fichiers de commande : `v4/fab/jlcpcb-panel-2026-12-08-fch1050/`, qui remplace `jlcpcb-panel-2026-12-08/` (resté avec la SRP1038A).
+- Rotations JLC (fichier de placement, relevées dans l'aperçu JLC le 2026-12-08) : SOT-23-5 +180°, SOT-23-6 (U505) −90°, SOIC-8-EP (U1) −90°, J501 à 180° (la règle Konnect `kicad-hro-type-c-31-m-12` 180° → 0° donne un connecteur retourné ici). Le reste est correct tel quel. Corrections intégrées au générateur `panel_bom_cpl.py`.
+- **Revue électrique externe (2026-12-08)**, dossier `review/v4-electrique/`. Aucune erreur de schéma ni d'empreinte. Corrections faites :
+  - L101 en **FCH1050-470M 47 µH (C20415550)** : la crête atteignait 3,55–3,67 A pour une limite minimale de 3,7 A (2,9 A de rubans + 0,2 A côté 5 V, L −20 %). Avec 47 µH, environ 3,4 A.
+  - **Refonte autour de U1** : C109 (4,7 µF 100 V) collé sous les broches 1–2, retour de masse par une via ; R103 (RON) sous la broche 4, l'ancien tracé de 23 mm le long du nœud de commutation est supprimé ; R101/R102/C102 regroupés à droite, EN le long du bord. Script `$CLAUDE_JOB_DIR/tmp/scripts/rework_u1.py`, sauvegarde `v4/carte-unique/freerouting/led-bar-v4-avant-refonte-U1.kicad_pcb`.
+  - **D101 (thermique)** : 9 vias de 0,3 mm dans la languette et un îlot de cuivre de 22 mm² au dos, même réseau (nœud de commutation), zone `SW_D101_bas` de priorité 3, sous le pad thermique isolant.
+  - **+12 V** : 4 vias de 0,8/0,4 mm de plus vers la bande `12V_tronc_bas`, soit 6 au total.
+  - **D401 → SMBJ51A (C1973217)** : écrêtage à 82,4 V, toujours sous les 100 V, et une alim à 50 V reste en dessous du claquage.
+  - Libellés de C15850 corrigés en 10 µF 25 V X5R (C301/C304/C305/C504/C505/C507) et LCSC de U502/U503 passé à C7484 : corrigés à la main dans KiCad le 2026-12-08, car les feuilles 04 et 05 contiennent des instances du projet V3.2 que Konnect refuse de modifier. Le schéma est à jour ; le générateur de BOM ne force plus rien.
+  - Non fait : l'étranglement de 0,2 mm sur `Net-(D401-K)` (208,5 ; 110,2 → 111,5), à 0,62 mm de la via de grille de D402. Pour la V5.
+  - Montage : le dessous de la carte sera isolé de l'alu sur toute la longueur. Les broches traversantes du XT30 et des pastilles sont sur `BUS_48V`, avant le fusible.
+  - Pour la V5 : démarrage progressif qui limite vraiment le dV/dt (crête d'environ 6 A pendant 1,4 ms aujourd'hui) ; retour de masse du bus partagé avec la masse des rubans.
+- **Tests à faire sur le prototype** :
+  1. Courant de 0,75 m de ruban en blanc à 100 % sous 12,0 V. Si on dépasse ~2,9 A par carte, plafonner la luminosité dans WLED.
+  2. Température de la languette de D101 (thermocouple), blanc à 100 %, 30 min, boîtier fermé. La jonction doit rester bien sous 150 °C.
+  3. Nœud de commutation à la première mise sous tension : le creux ne doit pas descendre sous −3 V au-delà de 20 ns (§7.1 LM5013).
+  4. Branchement à chaud du XT30 : vérifier que F401 tient et observer l'appel de courant.
+- Fichiers de commande à jour : `v4/fab/jlcpcb-panel-2026-12-08-revue/` (BOM 37 lignes / 88 pièces, fichier de placement 88 lignes). Les dossiers `jlcpcb-panel-2026-12-08/` et `-fch1050/` sont périmés.
+- Retour de la page BOM JLC (2026-12-08) : MINI-1 (C2838502) en « Standard Only » → assemblage Standard obligatoire. U502/U503 : C12494 à 0 en stock → C7484 (TI SN74AHCT1G125DBVR, SOT-23-5, même brochage), pour l'instant substitué dans le BOM seulement ; Konnect refuse de modifier ces symboles dans `05_esp32.kicad_sch` (enregistrements d'instance du projet V3.2 restés dans la feuille).

@@ -1,0 +1,32 @@
+** Drc report for led-bar-v4.kicad_pcb **
+** Created on 2026-12-08T11:34:01 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 4 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 115.6000 mm): Segment on Edge.Cuts
+    @(94.4500 mm, 101.0500 mm): Segment of U501 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 115.6000 mm): Segment on Edge.Cuts
+    @(94.4500 mm, 114.5500 mm): Segment of U501 on F.Silkscreen
+[lib_footprint_mismatch]: Footprint 'SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm_ThermalVias0.3' does not match copy in library 'led-bar-v2'
+    Local override; warning
+    @(187.3000 mm, 107.8000 mm): Footprint U1
+[lib_footprint_mismatch]: Footprint 'USB_C_Receptacle_HRO_TYPE-C-31-M-12' does not match copy in library 'Connector_USB'
+    Local override; warning
+    @(126.3000 mm, 104.1500 mm): Footprint J501
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

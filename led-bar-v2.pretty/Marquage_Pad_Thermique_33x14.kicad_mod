@@ -1,0 +1,42 @@
+(footprint "Marquage_Pad_Thermique_33x14"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Silkscreen frame marking the area that receives the insulating thermal pad (place on the back side). No copper pad.")
+  (tags "marking thermal_pad")
+  (attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+  (pad "" smd rect (at 0 0) (size 0.1 0.1) (layers "F.Fab"))
+  (fp_rect
+    (start -16.75 -7.2)
+    (end 16.75 7.2)
+    (stroke
+      (width 0.25)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.SilkS")
+    (uuid "468da2c2-dd8f-4e08-8376-122bb15ca4aa")
+  )
+  (fp_line
+    (start -16.75 -5.2)
+    (end -14.75 -7.2)
+    (stroke
+      (width 0.25)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "03cad747-14fc-48d2-af01-41a0929d04cb")
+  )
+  (fp_line
+    (start 16.75 5.2)
+    (end 14.75 7.2)
+    (stroke
+      (width 0.25)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "6f31c880-354e-4229-bd3f-cf384f8dfe82")
+  )
+  (fp_text reference "REF**" (at 0.0000 -1.3000 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "Marquage_Pad_Thermique_33x14" (at 0.0000 1.3000 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+)

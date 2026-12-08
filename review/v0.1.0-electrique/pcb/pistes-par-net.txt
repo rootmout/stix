@@ -1,0 +1,33 @@
+Net : largeur de piste mini / maxi (mm), longueur totale de piste (mm), nombre de vias, zones de cuivre
++12V: 0.15 / 0.15 mm, 25.0 mm ; vias: 6 ; zones: 12V_buck5V [F.Cu, priorité 2], 12V_sortie [F.Cu, priorité 2], 12V_tronc_bas [B.Cu, priorité 1]
++3V3: 0.15 / 0.40 mm, 65.8 mm ; vias: 2 ; zones: -
++48V: 0.20 / 0.60 mm, 64.3 mm ; vias: 5 ; zones: -
++5V: 0.30 / 0.30 mm, 62.5 mm ; vias: 6 ; zones: -
+/Buck 12V/FB_12V: 0.20 / 0.20 mm, 12.6 mm ; vias: 3 ; zones: -
+/Buck 12V/RAMP_12V: 0.20 / 0.20 mm, 3.9 mm ; vias: 0 ; zones: -
+/ESP32/CC1: 0.20 / 0.20 mm, 6.8 mm ; vias: 2 ; zones: -
+/ESP32/CC2: 0.20 / 0.20 mm, 7.7 mm ; vias: 2 ; zones: -
+/ESP32/DATA_AR_3V3: 0.20 / 0.20 mm, 34.0 mm ; vias: 2 ; zones: -
+/ESP32/DATA_AV_3V3: 0.20 / 0.20 mm, 30.8 mm ; vias: 2 ; zones: -
+/ESP32/ESP_BOOT: 0.15 / 0.20 mm, 17.5 mm ; vias: 3 ; zones: -
+/ESP32/ESP_EN: 0.15 / 0.15 mm, 23.4 mm ; vias: 2 ; zones: -
+/ESP32/ESP_IO2: 0.20 / 0.20 mm, 13.8 mm ; vias: 2 ; zones: -
+/ESP32/ESP_IO8: 0.20 / 0.20 mm, 7.2 mm ; vias: 2 ; zones: -
+/ESP32/USB_DN: 0.15 / 0.20 mm, 49.4 mm ; vias: 3 ; zones: -
+/ESP32/USB_DP: 0.15 / 0.20 mm, 32.1 mm ; vias: 2 ; zones: -
+/ESP32/VBUS: 0.15 / 0.40 mm, 36.9 mm ; vias: 4 ; zones: -
+/Entree 48V/BUS_48V: 0.50 / 2.50 mm, 45.5 mm ; vias: 3 ; zones: BUS48_bas [B.Cu, priorité 1]
+DATA_ARRIERE: 0.20 / 0.20 mm, 106.5 mm ; vias: 1 ; zones: -
+DATA_AVANT: 0.20 / 0.20 mm, 110.6 mm ; vias: 1 ; zones: -
+EN_BUCK: 0.20 / 0.20 mm, 4.6 mm ; vias: 0 ; zones: -
+GND: 0.15 / 2.50 mm, 42.1 mm ; vias: 105 ; zones: GND_haut [F.Cu, priorité 0], GND_bas [B.Cu, priorité 0]
+Net-(D101-K): pas de piste ; vias: 0 ; zones: SW_12V [F.Cu, priorité 2]
+Net-(D401-K): 0.20 / 0.60 mm, 40.2 mm ; vias: 2 ; zones: -
+Net-(D402-A): 0.15 / 0.20 mm, 24.8 mm ; vias: 3 ; zones: -
+Net-(D501-K): 0.30 / 0.30 mm, 35.0 mm ; vias: 2 ; zones: -
+Net-(R501-Pad1): 0.20 / 0.20 mm, 2.2 mm ; vias: 0 ; zones: -
+Net-(R502-Pad1): 0.20 / 0.20 mm, 2.2 mm ; vias: 0 ; zones: -
+Net-(U1-BST): 0.20 / 0.20 mm, 4.3 mm ; vias: 0 ; zones: -
+Net-(U1-RON): 0.20 / 0.20 mm, 23.3 mm ; vias: 2 ; zones: -
+Net-(U3-FB): 0.20 / 0.20 mm, 13.2 mm ; vias: 0 ; zones: -
+Net-(U3-PH): 0.60 / 0.60 mm, 12.1 mm ; vias: 0 ; zones: -

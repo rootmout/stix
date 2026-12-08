@@ -1,0 +1,2 @@
+Bibliothèque KiCad officielle Espressif (https://github.com/espressif/kicad-libraries), récupérée le 2026-12-03.
+Symbole Espressif.kicad_sym (fichier complet, non modifié) et empreinte ESP32-C3-MINI-1 uniquement.
