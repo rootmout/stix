@@ -31,8 +31,8 @@ def fix_rot(ref,rot):
 pan=pcbnew.LoadBoard(PANEL_PCB)
 # offset of each panel copy, from U1
 offs=sorted({(round((f.GetPosition().x-single['U1'].x)/MM,4),round((f.GetPosition().y-single['U1'].y)/MM,4)) for f in pan.GetFootprints() if f.GetReference()=='U1'},key=lambda o:o[1])
-assert len(offs)==2, offs
-FULL={0}
+assert len(offs)%2==0, offs     # 2 cartes par barre
+FULL={i for i in range(len(offs)) if i%2==0}   # B1, B3… (rangées paires, depuis le haut) = cartes complètes
 def board_of(f):
     r=f.GetReference(); s=single[r]
     d=(round((f.GetPosition().x-s.x)/MM,4),round((f.GetPosition().y-s.y)/MM,4))
