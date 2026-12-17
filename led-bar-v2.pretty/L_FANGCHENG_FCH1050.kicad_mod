@@ -1,104 +1,139 @@
 (footprint "L_FANGCHENG_FCH1050"
-  (version 20240108)
-  (generator "konnect")
-  (layer "F.Cu")
-  (descr "FANGCHENG FCH1050 molded power inductor, 11.5x10.5x5.0 mm max. Land pattern per manufacturer datasheet: pads 2.5 x 4.0 mm, 9.5 mm outer extent (7.0 mm centres).")
-  (attr smd)
-  (pad "1" smd rect (at -3.5 0) (size 2.5 4) (layers "F.Cu" "F.Mask" "F.Paste"))
-  (pad "2" smd rect (at 3.5 0) (size 2.5 4) (layers "F.Cu" "F.Mask" "F.Paste"))
-  (fp_rect
-    (start -5.9 -5.4)
-    (end 5.9 5.4)
-    (stroke
-      (width 0.05)
-      (type solid)
-    )
-    (fill no)
-    (layer "F.CrtYd")
-    (uuid "b87848f3-f580-4adc-bd5c-31f920845a91")
-  )
-  (fp_line
-    (start -5.86 -5.36)
-    (end -5.86 5.36)
-    (stroke
-      (width 0.12)
-      (type solid)
-    )
-    (layer "F.SilkS")
-    (uuid "b77b70f5-0efb-48fb-9622-952d8762d212")
-  )
-  (fp_line
-    (start 5.86 -5.36)
-    (end 5.86 5.36)
-    (stroke
-      (width 0.12)
-      (type solid)
-    )
-    (layer "F.SilkS")
-    (uuid "7e641ce3-5539-4c56-ba28-83c7cb766285")
-  )
-  (fp_line
-    (start -5.86 -5.36)
-    (end -5.1 -5.36)
-    (stroke
-      (width 0.12)
-      (type solid)
-    )
-    (layer "F.SilkS")
-    (uuid "66938e4f-d267-455b-ac4a-0954de80e7b9")
-  )
-  (fp_line
-    (start -5.86 5.36)
-    (end -5.1 5.36)
-    (stroke
-      (width 0.12)
-      (type solid)
-    )
-    (layer "F.SilkS")
-    (uuid "3a6a3caa-d259-46fd-81c2-a862b68268e6")
-  )
-  (fp_line
-    (start 5.86 -5.36)
-    (end 5.1 -5.36)
-    (stroke
-      (width 0.12)
-      (type solid)
-    )
-    (layer "F.SilkS")
-    (uuid "69c592b0-9d82-4d9b-b8b9-e836b8b22ba3")
-  )
-  (fp_line
-    (start 5.86 5.36)
-    (end 5.1 5.36)
-    (stroke
-      (width 0.12)
-      (type solid)
-    )
-    (layer "F.SilkS")
-    (uuid "11d675e9-330a-4ab9-8fae-886711a42494")
-  )
-  (fp_rect
-    (start -5.75 -5.25)
-    (end 5.75 5.25)
-    (stroke
-      (width 0.1)
-      (type solid)
-    )
-    (fill no)
-    (layer "F.Fab")
-    (uuid "52727e6c-a56c-4f23-b771-0af89e1d1812")
-  )
-  (fp_text reference "REF**" (at 0.0000 -3.1500 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
-  (fp_text value "L_FANGCHENG_FCH1050" (at 0.0000 3.1500 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
-  (model "${KIPRJMOD}/../../led-bar-v2.3dshapes/L_FANGCHENG_FCH1050.step"
-    (offset
-      (xyz 0 0 0)
-    )
-    (scale
-      (xyz 1 1 1)
-    )
-    (rotate
-      (xyz 0 0 0)
-    )
-  )
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "FANGCHENG FCH1050 molded power inductor, 11.5x10.5x5.0 mm max. Pads 3.0 x 3.6 mm, 12.3 mm outer extent, covering the 2.3 x 3.0 mm electrodes at the body edge (the datasheet's 9.5 mm land pattern only covers ~1.3 mm of them).")
+	(property "Reference" "REF**"
+		(at 0 -3.15 0)
+		(layer "F.SilkS")
+		(uuid "2cbeb8a4-c816-4cd4-8e6b-58fd79f8dec7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L_FANGCHENG_FCH1050"
+		(at 0 3.15 0)
+		(layer "F.Fab")
+		(uuid "26f058c8-c739-4c98-bf04-e18dada4d93b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f855113e-3dff-477e-aaae-c4882676232d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "febeb26c-f60f-4de0-a17f-f6fac4d5da85")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.86 -5.36)
+		(end -5.1 -5.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fee69666-4e06-4592-a2e0-764ab504cdf4")
+	)
+	(fp_line
+		(start -5.86 5.36)
+		(end -5.1 5.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4e3c3c02-18c9-446e-aee4-d66cc761ee72")
+	)
+	(fp_line
+		(start 5.86 -5.36)
+		(end 5.1 -5.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bfd8bc8d-8b6e-4473-a612-ea6e8b8d3b6e")
+	)
+	(fp_line
+		(start 5.86 5.36)
+		(end 5.1 5.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "af453009-0af5-4c6f-a647-62311d04452d")
+	)
+	(fp_rect
+		(start -6.4 -5.4)
+		(end 6.4 5.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "6c6f609f-7f4c-43f5-91a0-4f6d4b1aed60")
+	)
+	(fp_rect
+		(start -5.75 -5.25)
+		(end 5.75 5.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b08c7fdd-b532-4c21-9a6f-e51c69d6ad4d")
+	)
+	(pad "1" smd rect
+		(at -4.65 0)
+		(size 3 3.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "981ed8ff-316d-49ea-adb8-32262ff4d978")
+	)
+	(pad "2" smd rect
+		(at 4.65 0)
+		(size 3 3.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1d8c9e6d-fd07-4ddc-a093-4b792a8b6139")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../../led-bar-v2.3dshapes/L_FANGCHENG_FCH1050.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

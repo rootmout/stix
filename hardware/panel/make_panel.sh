@@ -22,6 +22,13 @@ PYTHONPATH=$KIKIT_PATH $P -c "import sys; from kikit.ui import cli; sys.argv=['k
 $P - <<PY 2>&1 | grep -v -i -E 'fontconfig|assert|memory leak|Debug'
 import pcbnew
 b=pcbnew.LoadBoard('$OUT/$NAME.kicad_pcb')
+# Cmts.User porte les lignes de V-cut pour JLC : on en retire les dessins des empreintes (cercles de tête de vis
+# des trous M2.5, que JLC prenait pour des découpes « ko »), envoyés sur Dwgs.User qui n'est pas exporté.
+n=0
+for f in b.GetFootprints():
+    for it in f.GraphicalItems():
+        if it.GetLayer()==pcbnew.Cmts_User: it.SetLayer(pcbnew.Dwgs_User); n+=1
+print('Cmts.User -> Dwgs.User :', n, 'dessins d empreintes')
 pcbnew.ZONE_FILLER(b).Fill(b.Zones()); pcbnew.SaveBoard('$OUT/$NAME.kicad_pcb',b); print('zones refilled')
 PY
 rm -f $OUT/~*.lck
