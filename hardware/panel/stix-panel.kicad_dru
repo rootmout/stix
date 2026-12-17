@@ -20,12 +20,8 @@
 	(condition "A.memberOfFootprint('U501')")
 	(constraint edge_clearance (min 0.25mm)))
 
-# Trous M2,5 (H1-H3) : entretoise hexagonale 5 mm sur plats / tête de vis -> pas de cuivre
-# à moins de 2 mm du bord du trou (zone libre ~Ø6,7).
-(rule "Board_0-Trous M2.5 zone libre"
-	(condition "A.Type == 'Pad' && (A.intersectsCourtyard('H1') || A.intersectsCourtyard('H2') || A.intersectsCourtyard('H3'))")
-	(constraint clearance (min 2.0mm))
-	(constraint hole_clearance (min 2.0mm)))
+# Encoches de fixation (entretoises M2, v0.2.0) : le dégagement autour de chaque encoche
+# est assuré par des zones interdites (pistes, vias, cuivre) dans la carte, pas par une règle.
 
 # LM5013 (SOIC-8 + pad exposé) : l'empreinte elle-même met ~0,2 mm entre les broches et l'EP.
 # Les classes Alim_12V / Alim_48V (0,25 / 0,4 mm) ne s'appliquent pas entre pastilles de U1.
@@ -52,12 +48,8 @@
 	(condition "A.memberOfFootprint('U501')")
 	(constraint edge_clearance (min 0.25mm)))
 
-# Trous M2,5 (H1-H3) : entretoise hexagonale 5 mm sur plats / tête de vis -> pas de cuivre
-# à moins de 2 mm du bord du trou (zone libre ~Ø6,7).
-(rule "Board_1-Trous M2.5 zone libre"
-	(condition "A.Type == 'Pad' && (A.intersectsCourtyard('H1') || A.intersectsCourtyard('H2') || A.intersectsCourtyard('H3'))")
-	(constraint clearance (min 2.0mm))
-	(constraint hole_clearance (min 2.0mm)))
+# Encoches de fixation (entretoises M2, v0.2.0) : le dégagement autour de chaque encoche
+# est assuré par des zones interdites (pistes, vias, cuivre) dans la carte, pas par une règle.
 
 # LM5013 (SOIC-8 + pad exposé) : l'empreinte elle-même met ~0,2 mm entre les broches et l'EP.
 # Les classes Alim_12V / Alim_48V (0,25 / 0,4 mm) ne s'appliquent pas entre pastilles de U1.

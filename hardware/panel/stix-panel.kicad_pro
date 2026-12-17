@@ -470,23 +470,31 @@
     "netclass_patterns": [
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U501-GPIO3{slash}ADC1_CH3-Pad6)"
+        "pattern": "Board_0-unconnected-(U1-PGOOD-Pad6)"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-/Buck 12V/FB_12V"
+        "pattern": "Board_0-unconnected-(J501-SBU1-PadA8)"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U501-NC-Pad24)"
+        "pattern": "Board_0-unconnected-(U3-EN-Pad1)"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-Net-(U3-FB)"
+        "pattern": "Board_0-Net-(C403-Pad2)"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-EN_BUCK"
+        "pattern": "Board_0-unconnected-(J501-SBU2-PadB8)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-unconnected-(U501-GPIO10-Pad16)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-unconnected-(U501-GPIO7-Pad21)"
       },
       {
         "netclass": "Board_0-Default",
@@ -494,7 +502,11 @@
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U501-NC-Pad17)"
+        "pattern": "Board_0-EN_BUCK"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-/Buck 12V/FB_12V"
       },
       {
         "netclass": "Board_0-Default",
@@ -502,19 +514,19 @@
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-Net-(U1-BST)"
+        "pattern": "Board_0-unconnected-(U501-GPIO3{slash}ADC1_CH3-Pad6)"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U501-GPIO0{slash}ADC1_CH0{slash}XTAL_32K_P-Pad12)"
+        "pattern": "Board_0-unconnected-(U501-GPIO20{slash}U0RXD-Pad30)"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-/ESP32/DATA_AR_3V3"
+        "pattern": "Board_0-unconnected-(U501-NC-Pad4)"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U501-GPIO1{slash}ADC1_CH1{slash}XTAL_32K_N-Pad13)"
+        "pattern": "Board_0-Net-(D402-A)"
       },
       {
         "netclass": "Board_0-Default",
@@ -522,23 +534,91 @@
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-/ESP32/ESP_IO8"
+        "pattern": "Board_0-/ESP32/ESP_EN"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-/ESP32/ESP_IO2"
+        "pattern": "Board_0-Net-(U1-BST)"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U501-NC-Pad33)"
+        "pattern": "Board_0-unconnected-(U501-NC-Pad9)"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-DATA_AVANT"
+        "pattern": "Board_0-/ESP32/CC1"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U501-NC-Pad35)"
+        "pattern": "Board_0-GND"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-unconnected-(U501-NC-Pad17)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-unconnected-(U501-NC-Pad15)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-/ESP32/CC2"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-unconnected-(U501-NC-Pad25)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-unconnected-(U501-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-/Buck 12V/RAMP_12V"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-Net-(U3-FB)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-Net-(R501-Pad1)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-unconnected-(U501-NC-Pad28)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-/ESP32/DATA_AV_3V3"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-unconnected-(U501-GPIO21{slash}U0TXD-Pad31)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-/ESP32/NTC"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-unconnected-(U501-GPIO0{slash}ADC1_CH0{slash}XTAL_32K_P-Pad12)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-unconnected-(U501-NC-Pad34)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-/ESP32/ESP_BOOT"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-unconnected-(U501-NC-Pad24)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-DATA_ARRIERE"
       },
       {
         "netclass": "Board_0-Default",
@@ -550,43 +630,19 @@
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U501-NC-Pad7)"
+        "pattern": "Board_0-/ESP32/ESP_IO8"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U501-NC-Pad9)"
+        "pattern": "Board_0-/ESP32/ESP_IO2"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-GND"
+        "pattern": "Board_0-DATA_AVANT"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U501-NC-Pad34)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U501-NC-Pad4)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U501-GPIO7-Pad21)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U501-NC-Pad28)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-/ESP32/ESP_BOOT"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-DATA_ARRIERE"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U501-GPIO21{slash}U0TXD-Pad31)"
+        "pattern": "Board_0-unconnected-(U501-NC-Pad35)"
       },
       {
         "netclass": "Board_0-Default",
@@ -594,67 +650,15 @@
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-/ESP32/DATA_AV_3V3"
+        "pattern": "Board_0-unconnected-(U501-NC-Pad33)"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(J501-SBU2-PadB8)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-/ESP32/CC1"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U501-NC-Pad25)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-Net-(R501-Pad1)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U501-NC-Pad15)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(J501-SBU1-PadA8)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U501-GPIO10-Pad16)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-/ESP32/CC2"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-/ESP32/ESP_EN"
+        "pattern": "Board_0-/ESP32/DATA_AR_3V3"
       },
       {
         "netclass": "Board_0-Default",
         "pattern": "Board_0-unconnected-(U501-GPIO6-Pad20)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-Net-(D402-A)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-/Buck 12V/RAMP_12V"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U1-PGOOD-Pad6)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U501-GPIO20{slash}U0RXD-Pad30)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U3-EN-Pad1)"
       },
       {
         "netclass": "Board_0-USB",
@@ -706,39 +710,11 @@
       },
       {
         "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U501-GPIO10-Pad16)"
+        "pattern": "Board_1-unconnected-(U501-NC-Pad34)"
       },
       {
         "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U504-NC-Pad4)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U501-NC-Pad33)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U501-NC-Pad25)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U501-NC-Pad15)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-DATA_AVANT"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-/ESP32/CC1"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-Net-(D402-A)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-/Buck 12V/FB_12V"
+        "pattern": "Board_1-EN_BUCK"
       },
       {
         "netclass": "Board_1-Default",
@@ -746,7 +722,11 @@
       },
       {
         "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U501-NC-Pad17)"
+        "pattern": "Board_1-DATA_ARRIERE"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-/ESP32/DATA_AR_3V3"
       },
       {
         "netclass": "Board_1-Default",
@@ -754,27 +734,27 @@
       },
       {
         "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U501-GPIO6-Pad20)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U501-GPIO20{slash}U0RXD-Pad30)"
+      },
+      {
+        "netclass": "Board_1-Default",
         "pattern": "Board_1-/ESP32/ESP_BOOT"
       },
       {
         "netclass": "Board_1-Default",
-        "pattern": "Board_1-/ESP32/CC2"
+        "pattern": "Board_1-unconnected-(U501-NC-Pad25)"
       },
       {
         "netclass": "Board_1-Default",
-        "pattern": "Board_1-Net-(U1-RON)"
+        "pattern": "Board_1-Net-(R502-Pad1)"
       },
       {
         "netclass": "Board_1-Default",
-        "pattern": "Board_1-/Buck 12V/RAMP_12V"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U501-NC-Pad10)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U501-GPIO7-Pad21)"
+        "pattern": "Board_1-unconnected-(U501-NC-Pad4)"
       },
       {
         "netclass": "Board_1-Default",
@@ -786,79 +766,7 @@
       },
       {
         "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U501-NC-Pad35)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U501-GPIO21{slash}U0TXD-Pad31)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-DATA_ARRIERE"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U501-NC-Pad34)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-Net-(R502-Pad1)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U501-NC-Pad24)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U501-NC-Pad32)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-EN_BUCK"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U1-PGOOD-Pad6)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U501-NC-Pad28)"
-      },
-      {
-        "netclass": "Board_1-Default",
         "pattern": "Board_1-/ESP32/ESP_IO2"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U501-GPIO0{slash}ADC1_CH0{slash}XTAL_32K_P-Pad12)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-Net-(U1-BST)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-/ESP32/DATA_AV_3V3"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(J501-SBU2-PadB8)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(J501-SBU1-PadA8)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U501-NC-Pad4)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U501-GPIO6-Pad20)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-GND"
       },
       {
         "netclass": "Board_1-Default",
@@ -866,11 +774,19 @@
       },
       {
         "netclass": "Board_1-Default",
-        "pattern": "Board_1-/ESP32/DATA_AR_3V3"
+        "pattern": "Board_1-GND"
       },
       {
         "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U501-GPIO1{slash}ADC1_CH1{slash}XTAL_32K_N-Pad13)"
+        "pattern": "Board_1-/Buck 12V/FB_12V"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-/Buck 12V/RAMP_12V"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U501-NC-Pad15)"
       },
       {
         "netclass": "Board_1-Default",
@@ -878,7 +794,7 @@
       },
       {
         "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U501-GPIO20{slash}U0RXD-Pad30)"
+        "pattern": "Board_1-DATA_AVANT"
       },
       {
         "netclass": "Board_1-Default",
@@ -886,11 +802,103 @@
       },
       {
         "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U501-NC-Pad10)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-Net-(U1-RON)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U501-GPIO10-Pad16)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-/ESP32/CC2"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-Net-(U1-BST)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(J501-SBU2-PadB8)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U501-NC-Pad33)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U501-NC-Pad32)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U501-NC-Pad24)"
+      },
+      {
+        "netclass": "Board_1-Default",
         "pattern": "Board_1-/ESP32/ESP_EN"
       },
       {
         "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U501-GPIO21{slash}U0TXD-Pad31)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(J501-SBU1-PadA8)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U501-NC-Pad17)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U501-GPIO7-Pad21)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-Net-(D402-A)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U501-NC-Pad35)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-Net-(C403-Pad2)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U504-NC-Pad4)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U501-NC-Pad28)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-/ESP32/NTC"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-/ESP32/CC1"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-/ESP32/DATA_AV_3V3"
+      },
+      {
+        "netclass": "Board_1-Default",
         "pattern": "Board_1-unconnected-(U501-GPIO3{slash}ADC1_CH3-Pad6)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U1-PGOOD-Pad6)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U501-GPIO0{slash}ADC1_CH0{slash}XTAL_32K_P-Pad12)"
       },
       {
         "netclass": "Board_1-USB",
